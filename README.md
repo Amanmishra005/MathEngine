@@ -1,6 +1,6 @@
-# MathEngine
+# Vector/Matrix_Math_Library
 
-MathEngine is a small, production-ready C++17 library for vector and matrix mathematics.
+Vector/Matrix_Math_Library is a small, production-ready C++17 library for vector and matrix mathematics.
 It is designed for Windows developers who want a clean library with runnable examples, tests, and a simple one-command setup.
 
 ## Project Overview
