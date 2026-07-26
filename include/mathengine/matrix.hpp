@@ -266,6 +266,5 @@ inline Matrix randomMatrix(std::size_t rows, std::size_t cols, double min = -1.0
     return matrix;
 }
 
-}  // namespace utility
-
-}  // namespace mathengine
+} 
+}  
